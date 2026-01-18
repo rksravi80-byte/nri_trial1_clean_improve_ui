@@ -1,0 +1,76 @@
+﻿Analyzing nri_trial1_clean-main improve apk...                  
+
+   info - Use 'const' with the constructor to improve performance - lib\components\my_video_player.dart:74:27 - prefer_const_constructors
+   info - 'VideoPlayerController.network' is deprecated and shouldn't be used. Use VideoPlayerController.networkUrl instead - lib\components\square_media_box.dart:26:21 - deprecated_member_use
+warning - Unused import: 'package:flutter/material.dart' - lib\core\services\fcm_service.dart:3:8 - unused_import
+   info - Don't invoke 'print' in production code - lib\core\services\fcm_service.dart:21:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\core\services\fcm_service.dart:28:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\core\services\fcm_service.dart:41:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\core\services\fcm_service.dart:43:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\core\services\fcm_service.dart:57:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\core\services\fcm_service.dart:59:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\core\services\fcm_service.dart:65:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\core\services\fcm_service.dart:73:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\core\services\fcm_service.dart:79:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\core\services\fcm_service.dart:94:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\core\services\fcm_service.dart:96:7 - avoid_print
+   info - Use 'const' with the constructor to improve performance - lib\core\services\notification_service.dart:140:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\core\services\notification_service.dart:141:16 - prefer_const_constructors
+warning - Duplicate import - lib\features\auth\data\supabase_auth_repo.dart:6:8 - duplicate_import
+warning - The method doesn't override an inherited method - lib\features\crowdfunding\data\supabase_crowd_repo.dart:159:16 - override_on_non_overriding_member
+warning - Unused import: '../../../profile/presentation/pages/profile_page.dart' - lib\features\crowdfunding\presentation\components\comment_sheet.dart:10:8 - unused_import
+   info - Don't use 'BuildContext's across async gaps - lib\features\crowdfunding\presentation\components\comment_sheet.dart:186:35 - use_build_context_synchronously
+   info - Use 'const' with the constructor to improve performance - lib\features\crowdfunding\presentation\components\crowd_post_actions.dart:117:12 - prefer_const_constructors
+warning - Unused import: '../../../profile/presentation/pages/profile_page.dart' - lib\features\crowdfunding\presentation\components\crowd_post_header.dart:10:8 - unused_import
+   info - Statements in an if should be enclosed in a block - lib\features\crowdfunding\presentation\components\donation_sheet.dart:98:53 - curly_braces_in_flow_control_structures
+warning - Unused import: 'dart:ui' - lib\features\crowdfunding\presentation\pages\upload_crowd_page.dart:2:8 - unused_import
+   info - Don't use 'BuildContext's across async gaps - lib\features\crowdfunding\presentation\pages\upload_crowd_page.dart:122:18 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\features\crowdfunding\presentation\pages\upload_crowd_page.dart:158:13 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\crowdfunding\presentation\pages\upload_crowd_page.dart:343:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\crowdfunding\presentation\pages\upload_crowd_page.dart:489:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\crowdfunding\presentation\pages\upload_crowd_page.dart:499:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\crowdfunding\presentation\pages\upload_crowd_page.dart:506:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\crowdfunding\presentation\pages\upload_crowd_page.dart:530:41 - deprecated_member_use
+warning - Duplicate import - lib\features\home\presentation\pages\home_page.dart:13:8 - duplicate_import
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\features\home\presentation\pages\official_updates_page.dart:50:19 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\pages\official_updates_page.dart:51:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\pages\official_updates_page.dart:52:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\pages\official_updates_page.dart:53:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\pages\official_updates_page.dart:54:20 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\pages\official_updates_page.dart:56:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\pages\official_updates_page.dart:59:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\pages\official_updates_page.dart:60:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\pages\official_updates_page.dart:61:11 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\pages\official_updates_page.dart:62:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\pages\official_updates_page.dart:63:20 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\pages\official_updates_page.dart:65:22 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\features\home\presentation\pages\official_updates_page.dart:68:11 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\home\presentation\widgets\achievement_detail_page.dart:247:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\home\presentation\widgets\achievement_plate.dart:128:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\home\presentation\widgets\achievement_plate.dart:162:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\home\presentation\widgets\achievement_plate.dart:163:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\home\presentation\widgets\achievement_plate.dart:198:61 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\home\presentation\widgets\achievement_plate.dart:206:63 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\home\presentation\widgets\achievement_plate.dart:236:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\home\presentation\widgets\achievement_plate.dart:265:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\home\presentation\widgets\achievement_plate.dart:296:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\home\presentation\widgets\achievement_plate.dart:510:50 - deprecated_member_use
+   info - The import of 'package:flutter/foundation.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' - lib\features\home\presentation\widgets\official_feed.dart:5:8 - unnecessary_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\home\presentation\widgets\official_feed.dart:52:41 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\features\profile\data\supabase_profile_repo.dart:69:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\features\profile\data\supabase_profile_repo.dart:72:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\features\profile\data\supabase_profile_repo.dart:78:5 - avoid_print
+warning - Unused import: '../../domain/entities/profile_user.dart' - lib\features\profile\presentation\cubits\profile_cubit.dart:8:10 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\profile\presentation\pages\about_application_page.dart:103:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\profile\presentation\pages\faq_page.dart:75:32 - deprecated_member_use
+warning - The left operand can't be null, so the right operand is never executed - lib\features\profile\presentation\pages\profile_edit_page.dart:36:49 - dead_null_aware_expression
+warning - The left operand can't be null, so the right operand is never executed - lib\features\profile\presentation\pages\profile_edit_page.dart:37:47 - dead_null_aware_expression
+warning - The left operand can't be null, so the right operand is never executed - lib\features\profile\presentation\pages\profile_edit_page.dart:38:47 - dead_null_aware_expression
+warning - The left operand can't be null, so the right operand is never executed - lib\features\profile\presentation\pages\profile_edit_page.dart:40:61 - dead_null_aware_expression
+   info - Don't use 'BuildContext's across async gaps - lib\features\profile\presentation\pages\profile_edit_page.dart:89:9 - use_build_context_synchronously
+   info - The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/foundation.dart' - lib\features\storage\data\supabase_storage_repo.dart:1:8 - unnecessary_import
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:133:36 - use_build_context_synchronously
+   info - 'dart:js' is deprecated and shouldn't be used. Use dart:js_interop instead - lib\services\payment_service_web.dart:2:1 - deprecated_member_use
+   info - 'dart:html' is deprecated and shouldn't be used. Use package:web and dart:js_interop instead - lib\services\payment_service_web.dart:4:1 - deprecated_member_use
+   info - The import of 'dart:typed_data' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/foundation.dart' - lib\utlis\image_converter.dart:1:8 - unnecessary_import
+
